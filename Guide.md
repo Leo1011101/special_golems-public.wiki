@@ -1,0 +1,1 @@
+Special Golems can only be created and summoned using Laslem's Pumpkin. They are only found in the overworld, in rare Golem Structures underground.
