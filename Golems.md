@@ -11,3 +11,15 @@
 * Terracotta Golems will leap when welding a mace
 * You can covert the Clay Golem into a Terracotta Golem by burning it
 * Clay Golems float
+
+# **Snow Golem**
+![](https://i.imgur.com/wyc5vRq.png)
+
+**Stats**
+* 8 health points
+
+**Info**
+* This Snow Golem is a variant of the original snow golem. Summoned using Laslem’s Pumpkin
+* Snowballs deal 1 damage. With enough snowballs, a target can become frozen
+* They do not die under rain if their Laslem’s Pumpkin head isn’t sheared off
+* They regenerate in cold biomes while it snows
