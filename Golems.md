@@ -1,9 +1,12 @@
 # **Terracotta/Clay Golem**
 ![](https://i.imgur.com/tOvLj9G.png)
-## Stats
+
+**Stats**
+
 • 40 health points
 
-## Specialty
+**Specialty**
+
 • The Terracotta/Clay Golem can pickup items to wear or weld them
 
 • Terracotta Golems will leap when welding a mace
