@@ -23,3 +23,23 @@
 * Snowballs deal 1 damage. With enough snowballs, a target can become frozen
 * They do not die under rain if their Laslem’s Pumpkin head isn’t sheared off
 * They regenerate in cold biomes while it snows
+
+# **Lapis Golem**
+
+**Stats**
+* ? health points
+
+**Info**
+* In progress
+
+# **Iron Golem**
+![](https://i.imgur.com/PPqhcv9.png)
+
+**Stats**
+* 100 health points
+
+**Info**
+* This Iron Golem is a variant of the original iron golem. Summoned using Laslem’s Pumpkin
+* Can be set to follow its creator
+* Will sprint when a target is too far away
+* Reduces direct damage by 0-3
