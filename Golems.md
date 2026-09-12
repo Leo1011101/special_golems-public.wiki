@@ -42,4 +42,5 @@
 * This Iron Golem is a variant of the original iron golem. Summoned using Laslem’s Pumpkin
 * Can be set to follow its creator
 * Will sprint when a target is too far away
+* Better damage
 * Reduces direct damage by 0-3
